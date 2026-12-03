@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Hollander Auto Parts">
+  <rect width="256" height="256" rx="28" fill="#15171a" />
+  <rect x="6" y="6" width="244" height="244" rx="24" fill="none" stroke="#24272b" stroke-width="6" />
+  <g fill="#c6f21d">
+    <polygon points="35,26 91,26 65,222 9,222" />
+    <polygon points="115,74 171,74 145,222 89,222" />
+    <polygon points="195,26 251,26 225,222 169,222" />
+  </g>
+</svg>
