@@ -54,7 +54,7 @@ npm run deploy       # builds dist/ and deploys it
 
 `wrangler.jsonc` serves `dist/` as Workers static assets with
 `not_found_handling: "single-page-application"`, so deep links such as `/products/bmw-engine`
-resolve to the app. The deployed URL is `https://hollander-autoparts.<your-subdomain>.workers.dev`.
+resolve to the app. The deployed URL is `https://hollander-autoparts-v2.<your-subdomain>.workers.dev`.
 Run `npm run deploy:dry-run` to validate the bundle without uploading.
 
 ### Cloudflare Pages
@@ -64,8 +64,6 @@ Alternative dashboard route ("Need to use the legacy Pages workflow? Continue to
 - Build command: `npm run build`
 - Build output directory: `dist`
 - Node version: 20 or newer
-
-`public/_redirects` contains the SPA fallback rule (`/* /index.html 200`).
 
 ### Any static host
 
