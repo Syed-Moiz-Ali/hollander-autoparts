@@ -27,6 +27,11 @@ npm run dev
 
 The dev server runs on `http://localhost:8080`.
 
+> **Note on dependency resolution:** no lockfile is committed on purpose. The build host resolves
+> dependencies at build time (Cloudflare picks Bun here because `bunfig.toml` is present), which
+> guarantees the native binaries match its Linux runtime. Lockfiles generated on Windows omit the
+> Linux-only `lightningcss` / `@emnapi` variants and break the build.
+
 ## Scripts
 
 | Script            | Purpose                      |
